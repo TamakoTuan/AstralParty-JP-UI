@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+vendor/
+data/
+decompiled/
+dump/
+prototype/
+backup/
+build/
+dist/
+*.log
+*.tmp
+*.bundle
+package_clean/payload/

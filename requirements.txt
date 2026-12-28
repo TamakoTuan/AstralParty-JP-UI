@@ -1,0 +1,8 @@
+UnityPy==1.25.4
+lz4==4.3.3
+brotli==1.2.1
+attrs==25.3.0
+fsspec==2025.3.0
+tpk_ar==0.2.4
+typing_extensions==4.13.2
+Pillow==10.4.0
